@@ -157,6 +157,16 @@ export const tools: Tool[] = [
     url: 'https://huggingface.co',
     pricing: 'freemium',
     tags: ['development', 'models', 'community']
+  },
+  {
+    id: 16,
+    name: 'Agent QA',
+    description: '用于在可重复的浏览器和移动端任务中评估AI智能体，支持轨迹记录和通过/失败断言。软件包在许可使用范围内不收取软件费用，但配置的模型、浏览器或设备服务商可能收费',
+    category: 'dev',
+    image: 'https://opengraph.githubassets.com/1/vostride/agent-qa',
+    url: 'https://github.com/vostride/agent-qa',
+    pricing: 'free',
+    tags: ['agent evaluation', 'software testing', 'source-available']
   }
 ];
 
